@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Detect and redact personal data and secrets in text. A prototype."
 readme = "README.md"
 requires-python = ">=3.12"
-license = "LicenseRef-Proprietary"
+license = "AGPL-3.0-only"
 license-files = ["LICENSE"]
 authors = [{ name = "Ahmed Badawy" }]
 keywords = ["pii", "redaction", "privacy", "secrets", "detection"]

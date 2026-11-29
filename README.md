@@ -178,4 +178,4 @@ See [SECURITY.md](SECURITY.md).
 
 ## License
 
-Copyright 2026 MASHREQ OÜ. All rights reserved. This is source-available software, not open source. You may read the code and run it locally to evaluate it. Any other use, including copying, changing, sharing or using it in a product or service, needs written permission from MASHREQ OÜ. See [LICENSE](LICENSE).
+Copyright 2026 Ahmed Badawy. Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0-only). You may use, change and share it under those terms, and if you run a changed version as a network service you must offer its source to the users of that service. See [LICENSE](LICENSE).
